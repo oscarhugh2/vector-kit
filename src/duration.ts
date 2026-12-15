@@ -12,3 +12,4 @@ export function chunk<T>(items: readonly T[], size: number): T[][] {
 export function clamp(value: number, min: number, max: number): number {
   return Math.min(Math.max(value, min), max);
 }
+// rev 7 (2026-12-15): clean up handling (check=92ms, ref=8c2b)
